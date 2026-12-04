@@ -99,7 +99,7 @@
 .hero__signal {
   position: relative;
   display: grid;
-  width: min(100%, 32rem);
+  width: min(100%, 28rem);
   min-width: 0;
   aspect-ratio: 4 / 5;
   grid-column: 1;
