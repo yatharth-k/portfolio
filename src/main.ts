@@ -94,6 +94,10 @@ const renderProjectVisual = (projectId: string) => {
     return `<div class="project-visual project-visual--image" aria-hidden="true" data-image-slot="${projectId}"><img class="project-visual__image" src="/images/rfp-intelligence.png" alt="" /><span>RFP INTELLIGENCE PLATFORM</span></div>`;
   }
 
+  if (projectId === 'coding-platform') {
+    return `<div class="project-visual project-visual--image" aria-hidden="true" data-image-slot="${projectId}"><img class="project-visual__image" src="/images/coding-platform.png" alt="" /><span>AI CODING PLATFORM</span></div>`;
+  }
+
   return `<div class="project-visual" aria-hidden="true" data-image-slot="${projectId}"><span>PROJECT IMAGE SLOT · 16:10</span></div>`;
 };
 
