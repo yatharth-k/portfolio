@@ -85,8 +85,17 @@ const projectLinks = (project: (typeof projects)[number]) =>
     .filter(Boolean)
     .join('');
 
-const renderProjectVisual = (projectId: string) =>
-  `<div class="project-visual" aria-hidden="true" data-image-slot="${projectId}"><span>PROJECT IMAGE SLOT · 16:10</span></div>`;
+const renderProjectVisual = (projectId: string) => {
+  if (projectId === 'bci-als') {
+    return `<div class="project-visual project-visual--image" aria-hidden="true" data-image-slot="${projectId}"><img class="project-visual__image" src="/images/bci-patent-schematic.png" alt="" /><span>PATENT FILED · BCI SYSTEM</span></div>`;
+  }
+
+  if (projectId === 'rfp-intelligence') {
+    return `<div class="project-visual project-visual--image" aria-hidden="true" data-image-slot="${projectId}"><img class="project-visual__image" src="/images/rfp-intelligence.png" alt="" /><span>RFP INTELLIGENCE PLATFORM</span></div>`;
+  }
+
+  return `<div class="project-visual" aria-hidden="true" data-image-slot="${projectId}"><span>PROJECT IMAGE SLOT · 16:10</span></div>`;
+};
 
 const projectStackIcons: Record<string, SimpleIcon> = {
   FastAPI: siFastapi,
@@ -311,11 +320,10 @@ app.innerHTML = `
   <main id="main-content">
     <section class="hero section" id="home" aria-labelledby="hero-title">
       <div class="shell hero__grid">
-        <div class="hero__signal" data-image-slot="hero-portrait" aria-hidden="true">
-          <span class="signal-line"></span>
-          <span class="signal-line"></span>
-          <span class="signal-line"></span>
-          <span class="signal-label">Portrait image slot</span>
+        <div class="hero__signal" data-image-slot="hero-portrait">
+          <img class="hero__portrait" src="/images/yatharth-portrait.jpg" alt="Portrait of Yatharth Kherodia" />
+          <span class="hero__portrait-shade" aria-hidden="true"></span>
+          <span class="signal-label" aria-hidden="true">Yatharth Kherodia · AI Engineer</span>
         </div>
         <div class="hero__content">
           <p class="eyebrow">${profile.role} · ${profile.location}</p>
