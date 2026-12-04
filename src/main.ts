@@ -102,6 +102,10 @@ const renderProjectVisual = (projectId: string) => {
     return `<div class="project-visual project-visual--image" aria-hidden="true" data-image-slot="${projectId}"><img class="project-visual__image" src="/images/matchvault.png" alt="" /><span>LOST &amp; FOUND</span></div>`;
   }
 
+  if (projectId === 'reminder-app') {
+    return `<div class="project-visual project-visual--image" aria-hidden="true" data-image-slot="${projectId}"><img class="project-visual__image" src="/images/reminder-app.png" alt="" /><span>SALARY &amp; BILL REMINDER</span></div>`;
+  }
+
   return `<div class="project-visual" aria-hidden="true" data-image-slot="${projectId}"><span>PROJECT IMAGE SLOT · 16:10</span></div>`;
 };
 
