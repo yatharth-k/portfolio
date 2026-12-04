@@ -61,7 +61,7 @@
 .skill-card__index {
   padding: 0.3rem 0.45rem;
   border-radius: 0.2rem;
-  background: rgb(246 173 66 / 13%);
+  background: rgb(255 106 0 / 13%);
   color: var(--accent);
   font-family: var(--font-mono);
   font-size: 0.62rem;
@@ -112,7 +112,7 @@
 
 .skill-card__items li:hover {
   transform: translateY(-2px);
-  border-color: rgb(246 173 66 / 35%);
+  border-color: rgb(255 106 0 / 35%);
   background: rgb(255 255 255 / 4%);
 }
 
@@ -121,9 +121,9 @@
   width: 2.5rem;
   height: 2.5rem;
   place-items: center;
-  border: 1px solid rgb(246 173 66 / 28%);
+  border: 1px solid rgb(255 106 0 / 28%);
   border-radius: 0.65rem;
-  background: rgb(246 173 66 / 7%);
+  background: rgb(255 106 0 / 7%);
   color: var(--accent);
   font-family: var(--font-display);
   font-size: 0.85rem;

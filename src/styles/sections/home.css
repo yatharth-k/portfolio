@@ -108,10 +108,10 @@
   justify-self: start;
   overflow: hidden;
   padding: clamp(1.15rem, 3vw, 2rem);
-  border: 1px solid rgb(246 173 66 / 24%);
+  border: 1px solid rgb(255 106 0 / 24%);
   border-radius: 0.85rem;
   background:
-    radial-gradient(ellipse at 50% 42%, rgb(246 173 66 / 7%), transparent 52%),
+    radial-gradient(ellipse at 50% 42%, rgb(255 106 0 / 7%), transparent 52%),
     linear-gradient(135deg, rgb(255 255 255 / 3%), transparent 46%),
     var(--surface);
 }

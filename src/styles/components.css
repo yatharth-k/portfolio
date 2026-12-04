@@ -238,14 +238,14 @@
 }
 
 .button--resume {
-  border-color: rgb(246 173 66 / 28%);
+  border-color: rgb(255 106 0 / 28%);
   background: transparent;
   color: var(--accent);
 }
 
 .button--resume:hover {
   border-color: var(--accent);
-  background: rgb(246 173 66 / 7%);
+  background: rgb(255 106 0 / 7%);
   color: var(--accent);
 }
 
@@ -290,7 +290,7 @@
 }
 
 .badge {
-  border-color: rgb(246 173 66 / 45%);
+  border-color: rgb(255 106 0 / 45%);
   color: var(--accent);
 }
 
