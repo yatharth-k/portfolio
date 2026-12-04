@@ -52,6 +52,13 @@ export function initProjects(scroll: ScrollController): () => void {
       const visual = modal.querySelector<HTMLElement>('.project-visual');
       if (!body || !visual) return;
 
+      if (visual.classList.contains('project-visual--image')) {
+        visual.removeAttribute('tabindex');
+        visual.removeAttribute('role');
+        visual.removeAttribute('aria-label');
+        visual.setAttribute('aria-hidden', 'true');
+      }
+
       const state = Flip.getState(body);
       bodyPlaceholder.replaceWith(body);
       visualPlaceholder.replaceWith(visual);
@@ -98,6 +105,12 @@ export function initProjects(scroll: ScrollController): () => void {
       const state = Flip.getState(body);
       panel.append(visual);
       panel.append(body);
+      if (visual.classList.contains('project-visual--image')) {
+        visual.tabIndex = 0;
+        visual.setAttribute('role', 'region');
+        visual.setAttribute('aria-label', 'Scrollable patent schematic; use horizontal scrolling to inspect the full image.');
+        visual.removeAttribute('aria-hidden');
+      }
       Flip.from(state, { duration: 0.65, ease: 'power2.inOut', absolute: true, nested: true });
       scroll.lenis?.stop();
       document.body.style.overflow = 'hidden';
