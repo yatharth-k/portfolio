@@ -16,7 +16,7 @@ export const profile = {
 
 export const experience = [
   {
-    company: 'Synapt',
+    company: 'SynaptAI @ Prodapt Solutions',
     title: 'AI Engineering Intern',
     period: 'June 2026 – November 2026',
     bullets: [
@@ -62,7 +62,7 @@ export const projects = [
       'Structured information extraction with confidence scoring.',
     ],
     stack: ['FastAPI', 'React', 'Qdrant', 'BM25/FTS5', 'RRF', 'Cross-encoder'],
-    links: { github: 'https://TODO', live: null },
+    links: { github: 'https://github.com/yatharth-k/rfp-intelligence-platform', live: null },
     featured: true,
   },
   {
@@ -83,13 +83,54 @@ export const projects = [
   },
   {
     id: 'coding-platform',
-    title: 'AI-Driven Coding Practice and Assessment Platform',
-    kind: 'Full-stack web app',
+    title: 'AI-Assisted Coding & Hiring Platform',
+    kind: 'AI-powered coding platform',
     blurb:
-      'Full-stack AI-powered coding platform that delivers personalized coding challenges and AI-generated feedback.',
-    details: ['Automated hints and adaptive difficulty adjustment.', 'LLM APIs for feedback generation.'],
-    stack: ['React', 'Node.js', 'LLM APIs'],
-    links: { github: null, live: 'https://TODO' },
+      'Interactive platform for coding practice and technical hiring, with progress tracking, contests, and an AI-assisted experience.',
+    details: [
+      'Practice coding problems and participate in contests.',
+      'Track XP, activity streaks, and progress.',
+      'Uses an animated interface with dynamic feedback.',
+    ],
+    stack: ['Vite', 'React', 'TypeScript', 'shadcn/ui', 'Tailwind CSS'],
+    links: {
+      github: 'https://github.com/yatharth-k/AI-Assisted-Coding-Hiring-Platform',
+      live: 'https://aiassistedcodingandhiringplatform.netlify.app',
+    },
+    featured: false,
+  },
+  {
+    id: 'matchvault',
+    title: 'MatchVault',
+    kind: 'Lost & found web app',
+    blurb:
+      'A dark-themed lost-and-found experience built around safe matching, privacy-aware contact, location filtering, and rewards for helping return items.',
+    details: [
+      'Report lost and found items with photos and location details.',
+      'The product is designed to restrict contact and chat to verified, high-confidence matches.',
+      'A rewards flow recognizes people who help return found items.',
+      'The README lists the AI matching engine, API, and authentication as planned work.',
+    ],
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Netlify'],
+    links: {
+      github: 'https://github.com/yatharth-k/MatchVault-Safe-verified-matching-of-lost-and-found-items.',
+      live: 'https://inspiring-tapioca-54c115.netlify.app/',
+    },
+    featured: false,
+  },
+  {
+    id: 'reminder-app',
+    title: 'Monthly Salary & Bill Reminder',
+    kind: 'Python CLI application',
+    blurb:
+      'A timezone-aware batch reminder tool for recurring monthly salary and bill payments, backed by SQLite.',
+    details: [
+      'Configure users and recurring reminders for monthly expenses.',
+      'Send notifications through the console or SMTP, with retry-safe delivery.',
+      'Persist reminder and payment history in SQLite; schedule runs with Task Scheduler or cron.',
+    ],
+    stack: ['Python', 'SQLite', 'Docker'],
+    links: { github: 'https://github.com/yatharth-k/reminder-app', live: null },
     featured: false,
   },
 ];
